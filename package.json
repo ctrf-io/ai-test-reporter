@@ -75,7 +75,7 @@
 		"@aws-sdk/client-bedrock-runtime": "3.1149.0",
 		"@google/generative-ai": "0.24.1",
 		"ctrf": "0.6.0",
-		"openai": "7.45.1",
+		"openai": "7.65.0",
 		"yargs": "18.2.0"
 	},
 	"exports": {
